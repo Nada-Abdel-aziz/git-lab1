@@ -1,3 +1,7 @@
 select * from Departments
-helloشيي 
+
+
+hello 
 select salary from employee
+
+
